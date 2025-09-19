@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex Shorthand Demo</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      width: 600px;
+      border: 2px solid #333;
+      margin-bottom: 30px;
+      resize: horizontal;  /* 👈 allows resizing */
+      overflow: auto;
+    }
+
+    .item {
+      flex: 1 1 100px; /* shorthand: grow shrink basis */
+      padding: 20px;
+      text-align: center;
+      border: 1px solid #999;
+      border-radius: 5px;
+      margin: 5px;
+      color: #fff;
+    }
+
+    .item-1 { background-color: #e91e63; flex: 1 1 200px; } /* bigger start */
+    .item-2 { background-color: #2196f3; }
+    .item-3 { background-color: #4caf50; }
+  </style>
+</head>
+<body>
+
+  <h2>Flex Shorthand Example</h2>
+  <p><strong>Resize the container</strong> to see how items grow or shrink based on their <code>flex</code> values.</p>
+
+  <div class="container">
+    <div class="item item-1">Item 1<br>(flex: 1 1 200px)</div>
+    <div class="item item-2">Item 2<br>(flex: 1 1 100px)</div>
+    <div class="item item-3">Item 3<br>(flex: 1 1 100px)</div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex Grow, Shrink, and Basis Demo</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      width: 600px;
+      border: 2px solid #333;
+      margin-bottom: 30px;
+      resize: horizontal;  /* 👈 allows resizing */
+      overflow: auto;
+    }
+
+    .item {
+      flex-grow: 1;
+      flex-shrink: 1;
+      flex-basis: 100px;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid #999;
+      border-radius: 5px;
+      margin: 5px;
+      color: #fff;
+    }
+
+    .item-1 { background-color: #e91e63; flex-basis: 200px; } /* bigger start */
+    .item-2 { background-color: #2196f3; }
+    .item-3 { background-color: #4caf50; }
+  </style>
+</head>
+<body>
+
+  <h2>Flex Grow, Shrink, and Basis Example</h2>
+  <p><strong>Try dragging the right edge of the container</strong> to resize it. Items will grow or shrink based on their <code>flex</code> values.</p>
+
+  <div class="container">
+    <div class="item item-1">Item 1<br>(basis: 200px)</div>
+    <div class="item item-2">Item 2<br>(basis: 100px)</div>
+    <div class="item item-3">Item 3<br>(basis: 100px)</div>
+  </div>
+
+</body>
+</html>

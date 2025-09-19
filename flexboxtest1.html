@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Align-Items Demo</title>
+  <style>
+    .container {
+      display: flex;
+      border: 2px solid #333;
+      padding: 10px;
+      margin: 20px 0;
+      height: 120px; /* taller container so alignment is visible */
+      background: #f8f8f8;
+    }
+
+    .item {
+      background: #2196f3;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      margin: 0 5px;
+      font-family: sans-serif;
+    }
+
+    .big-text {
+      font-size: 24px;
+    }
+
+    .title {
+      font-family: sans-serif;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="title">stretch (default)</div>
+  <div class="container" style="align-items: stretch;">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+  </div>
+
+  <div class="title">flex-start</div>
+  <div class="container" style="align-items: flex-start;">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+  </div>
+
+  <div class="title">flex-end</div>
+  <div class="container" style="align-items: flex-end;">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+  </div>
+
+  <div class="title">center</div>
+  <div class="container" style="align-items: center;">
+    <div class="item">1</div>
+    <div class="item">2</div>
+    <div class="item">3</div>
+  </div>
+
+  <div class="title">baseline</div>
+  <div class="container" style="align-items: baseline;">
+    <div class="item">1</div>
+    <div class="item big-text">BIG</div>
+    <div class="item">3</div>
+  </div>
+
+</body>
+</html>
